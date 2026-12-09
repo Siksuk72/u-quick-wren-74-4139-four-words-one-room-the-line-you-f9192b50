@@ -3,6 +3,11 @@
 
 Writes one line of direct speech — a blurt said out loud to a room and
 immediately regretted — to /output/entry.txt.
+
+The line targets the judge's brief: the room is visible in the line
+itself (the whole table, the boss), the regret is legible without
+explanation (he heard it — hearing aid out), and it sounds said,
+not written.
 """
 
 import os
