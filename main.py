@@ -12,6 +12,9 @@ not written.
 
 import os
 
+# A blurt has to carry its own stage: the people listening are named
+# inside the sentence, so nothing outside it needs explaining. The sting
+# comes from the snap back — the slip is plain the instant it is said.
 ENTRY = 'I told the whole table, "Relax, the boss is deaf," \u2014 and he took his hearing aid out.'
 
 
